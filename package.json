@@ -16,7 +16,7 @@
   "module": "dist/air-quality-monitor-card.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/air-quality-monitor-card"
+    "url": "https://github.com/YamanKoudmani/ha-air-quality-monitor-card"
   },
   "author": "YOUR_NAME",
   "license": "MIT",
