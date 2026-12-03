@@ -219,7 +219,8 @@ ${this._shouldShowSparkline(data, config)
       }
 
       ha-card {
-        padding: 20px;
+        padding: 8px 10px;
+        border-radius: 8px;
         box-sizing: border-box;
       }
 
@@ -239,31 +240,28 @@ ${this._shouldShowSparkline(data, config)
       }
 
       .entity-cell {
-        background: var(
-          --ha-card-background,
-          var(--card-background-color, var(--secondary-background-color, #f5f5f5))
-        );
-        border: 1px solid var(--divider-color, rgba(0, 0, 0, 0.08));
+        background: transparent;
+        border: none;
         border-radius: 12px;
-        padding: 16px;
+        padding: 8px;
         display: flex;
         flex-direction: column;
         gap: 8px;
-        transition: background 0.2s, box-shadow 0.2s;
+        transition: background 0.2s;
         box-sizing: border-box;
         min-width: 0;
         cursor: pointer;
       }
 
       .entity-cell:hover {
-        box-shadow: var(
-          --ha-card-box-shadow,
-          0 2px 8px rgba(0, 0, 0, 0.08)
+        background: var(
+          --ha-card-background,
+          var(--card-background-color, var(--secondary-background-color, #f5f5f5))
         );
       }
 
       .compact .entity-cell {
-        padding: 10px;
+        padding: 6px;
         border-radius: 8px;
         gap: 4px;
       }
